@@ -38,7 +38,7 @@ plugin = {
 The other way is to import exactly what you're going to use - I'll leave below an example of how to do
 ```python
 #Exemple:
-from bot import *
+from bot import sendMessage
 def any():
   sendMessage(chat_id=11093123, text='this is an example of text')
   return False
