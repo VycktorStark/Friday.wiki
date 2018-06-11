@@ -1,4 +1,4 @@
-<figure><img src="https://gitlab.com/DialogWizard/SextaFeira/uploads/5f0625f508faa2f6204a07072ca84d33/photo2027701296948160426.jpg"  alt="Project Friday" height="166" width="166" align="left"></figure>
+<figure><img src="https://gitlab.com/DialogWizards/Friday/uploads/596bbbe472a946cce4501c107978251f/friday_red.png"  alt="Project Friday" height="166" width="166" align="left"></figure>
 
       _____    ____       ___      ____           __       __   __
      |  ___|  |  _ \     |_ _|    |  _ \         /  \      \ \ / /
