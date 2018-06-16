@@ -12,8 +12,8 @@ Friday is a project created using "Telegram-Bot-API" written in Python3 to be a 
 
 ### [» Introduction](https://github.com/DialogWizards/Friday/wiki/Introduction)
 ### [» How to install](https://github.com/DialogWizards/Friday/wiki/Installation)
-### [» How to use / create plugin](https://github.com/DialogWizards/Friday/wiki/Plugins_usage)
-### [» How methods / how to use it](https://github.com/DialogWizards/Friday/wiki/Methods)
+### [» How to use the base plugin and create new ones](https://github.com/DialogWizards/Friday/wiki/Plugins_usage)
+### [» Base methods how to use it](https://github.com/DialogWizards/Friday/wiki/Methods)
 
 ## Contributing to this Wiki
 If you stumble upon a part of the wiki that is unclear or missing important points, please go ahead and drop us a message in our [Telegram Group](tg://join?invite=Gh1aWhLPWgX5z9EucSuzUg), or just edit the part yourself (anyone can contribute). We'd like our wiki to be as complete as possible 🙂
