@@ -1,10 +1,10 @@
 ## how to create plugin in my base
 
-well, first of all you should import the dependencies of the project, so in the first line write: `from bot import *`, hence create a function, and below this function you must assemble a diagram with data from the project - I will leave an example below
+well, first of all you should import the dependencies of the project, so in the first line write: `from TelegramBOT import *`, hence create a function, and below this function you must assemble a diagram with data from the project - I will leave an example below
 
 ```python
 #Exemple:
-from bot import *
+from TelegramBOT import *
 def any():
   sendMessage(chat_id=11093123, text='this is an example of text')
   return False
@@ -38,7 +38,7 @@ plugin = {
 The other way is to import exactly what you're going to use - I'll leave below an example of how to do
 ```python
 #Exemple:
-from bot import sendMessage
+from TelegramBOT import sendMessage
 def any():
   sendMessage(chat_id=11093123, text='this is an example of text')
   return False
