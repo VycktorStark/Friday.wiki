@@ -18,14 +18,3 @@ Friday is a project created using "Telegram-Bot-API" written in Python3 to be a 
 ## Contributing to this Wiki
 If you stumble upon a part of the wiki that is unclear or missing important points, please go ahead and drop us a message in our [Telegram Group](tg://join?invite=Gh1aWhLPWgX5z9EucSuzUg), or just edit the part yourself (anyone can contribute). We'd like our wiki to be as complete as possible 🙂
 
-### Developers of this project:
- - [Adilson Cavalcante](https://github.com/Player4NoobWinner)
-
- - [Vycktor Stark](https://github.com/VycktorStark) 
-
-#### I dedicate my sincere credit to the developers of the following projects that motivated us to create this base:
-
- - [Yago Pérez](https://github.com/yagop) for his [telegram-bot](https://github.com/yagop/telegram-bot), that root project that motivated us.
- - [Tiago Danin](https://github.com/TiagoDanin), for [Sid](https://github.com/TiagoDanin/Sid) and [SidBot](https://github.com/TiagoDanin/SidBot)
- - [Iman Daneshi](https://github.com/imandaneshi) and [Tiago Danin](https://github.com/TiagoDanin), for [Jack-telegram-bot](https://github.com/Imandaneshi/jack-telegram-bot)
- - [Topkecleon](https://github.com/topkecleon), for [otouto](https://github.com/topkecleon/otouto)
