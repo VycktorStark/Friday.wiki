@@ -1,12 +1,12 @@
 ## how to create plugin in my base
 
-well, first of all you should import the dependencies of the project, so in the first line write: `from TelegramBOT import *`, hence create a function, and below this function you must assemble a diagram with data from the project - I will leave an example below
+well, first of all you should import the dependencies of the project, so in the first line write: `from main import *`, and create a function, and below this function you must assemble a diagram with data of the plugin - I will leave examples below
 
 ```python
 #Exemple:
-from TelegramBOT import *
+from main import *
 def any():
-  sendMessage(chat_id=11093123, text='this is an example of text')
+  api.sendMessage(chat_id=11093123, text='this is an example of text')
   return False
 plugin = {
 	'patterns': [
@@ -19,7 +19,7 @@ plugin = {
 
 ```
 
-But there are other ways to create your plugin, one is, without dependence - I'll leave below an example of how to do:
+But there are other ways to create your plugin, one is, regardless of dependency - I'll leave below an example of how to do:
 ```python
 #Exemple:
 def any():
@@ -38,9 +38,9 @@ plugin = {
 The other way is to import exactly what you're going to use - I'll leave below an example of how to do
 ```python
 #Exemple:
-from TelegramBOT import sendMessage
+from main import api
 def any():
-  sendMessage(chat_id=11093123, text='this is an example of text')
+  api.sendMessage(chat_id=11093123, text='this is an example of text')
   return False
 
 plugin = {
