@@ -7,27 +7,23 @@ Cloning the repository:
 $ git clone https://github.com/DialogWizards/Friday.git
 
 ## To install the required libraries, execute: 
-$ pip install -r requirements.txt
+$ python3 run.py --install
 ```
 
  - **Before doing anything, take a look at the bot's settings**
 
 > • Make sure privacy is off (more information on the [Bots official FAQ page](https://core.telegram.org/bots/faq#what-messages-will-my-bot-get)). Send `/setprivacy` for [BotFather](http://telegram.me/BotFather) To check the current setting.
 
- - **After installation, open the project folder and with a text editor and make the following changes in the config.py file:**
+ - **After installation, open the project folder and with a text editor and make the following changes in the setting.py file:**
 
 
-> • Set `TOKEN` with the authentication token received from [BotFather] (http://telegram.me/BotFather) (in the `token` field that is on the `BOT`).
+> • Set `Token` with the authentication token received from [BotFather] (http://telegram.me/BotFather) in the `SECRET_KEY`.
 >
-> •  Set the `host` of your server on which the bot worked via webhook (in the `host` field that is on the `Sys`).
+> •  Set your Telegram ID in `SUDO`.
 >
-> •  Set your Telegram ID in `admin` (in the `sudo` field that is on the `Sys`).
+> • Set the support group ID in the `SUPPORT`.
 >
-
-
-> • Set the support group ID (in the `suporte` field that is on the `Sys`).
->
-> • Set the logs group ID (in the `logs` field that is on the `Sys`).
+> • Set the logs group ID in the `LOGS`.
 >
 
  - **Once you have done everything and run the base, go to**: [http://host:port/webhook_int](http://host:port/webhook_int)
