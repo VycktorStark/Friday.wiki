@@ -4,4 +4,4 @@
 ### [» How to use the base plugin and create new ones](https://github.com/DialogWizards/Friday/wiki/Plugins_usage)
 ### [» Base methods how to use it](https://github.com/DialogWizards/Friday/wiki/Methods)
 
-### [📰 CHANGELOG](https://github.com/DialogWizards/Friday/blob/master/CHANGELOG.md)
+### [📰 Releases Version](https://github.com/DialogWizards/Friday/releases)
